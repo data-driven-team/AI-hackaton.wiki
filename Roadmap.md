@@ -1,10 +1,10 @@
-Jobsnearme Roadmap AI Hackathon
+# Jobsnearme Roadmap AI Hackathon
 
-Цель
+## Цель
 
 Реализовать MVP (Minimum valuable product) проекта
 
-Jobsnearme MVP
+## Jobsnearme MVP
 
 Формирования списка навыков кандидата, истории трудоустройства
 Формирование списка вакансий в ближайшем регионе проживания (либо установленный целевой регион)
@@ -13,8 +13,8 @@ Jobsnearme MVP
 Развертывание системы в Интернет
 
 
-Профиль кандидата
-Данные Linkedin профиля
+## Профиль кандидата
+### Данные Linkedin профиля
 
 To access any of the following full profile fields, your app must request the r_fullprofile member permission. Note that r_basicprofile provides access to a sub-set of the fields made available by r_fullprofile, so if you are requesting r_fullprofile, there is no need to also request the r_basicprofile permission. 
 https://developer.linkedin.com/docs/fields/full-profile#
@@ -36,9 +36,9 @@ https://github.com/tomquirk/linkedin-api
 ! https://github.com/DEKHTIARJonathan/python3-linkedin
 https://github.com/johnidm/PyLinkedinAPI
 
-Профиль вакансии
+## Профиль вакансии
 
-Данные Indeed Вакансия
+### Данные Indeed Вакансия
 http://opensource.indeedeng.io/api-documentation/docs/job-search/
 https://dev.to/kashaziz/python-wrapper-for-indeed-job-search-api-57of
 
@@ -118,19 +118,19 @@ https://dev.to/kashaziz/python-wrapper-for-indeed-job-search-api-57of
 GitHub
 
 
-Формирование датасетов
+## Формирование датасетов
 Кандидатов
 Вакансий
 Определить данные необходимые для датасетов
 
 
-Реализация модели подбора вакансий кандидату
-Datasets
+## Реализация модели подбора вакансий кандидату
+### Datasets
 https://www.kaggle.com/madhab/jobposts
 
 Сгенерировать с помощью scraping. Искать в линкедин компании с вакансиями и их работников на эти должности. Найти соответствие периода вакансии и начало работы. Считать это успешный найм. 
 
-Реализации Backend/Frontend
+## Реализации Backend/Frontend
 Flask - в текущей реализации
 Django - по сравнению с Flask лучше
 
